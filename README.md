@@ -96,5 +96,6 @@ cat(logger$metrics_to_prometheus())
 Unit testing happens using `testthat`. To run all unit tests simply load devtools package while at the root of the repo:
 
 ```R
-devtools::test()
+Rscript -e "library(testthat); test_local()"
+
 ```
