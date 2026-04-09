@@ -1,0 +1,16 @@
+Package: gkelogmetrics
+Type: Package
+Title: GKE Log Metrics
+Version: 0.1.0
+Authors@R: person("GKE Log Metrics", email = "maintainer@example.com", role = c("aut", "cre"))
+Description: Normal logs + JSON metric logs + Prometheus integration mirroring the Python gke_log_metrics library.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.2.3
+Imports: 
+    R6,
+    jsonlite
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
